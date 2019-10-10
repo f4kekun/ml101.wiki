@@ -1,0 +1,49 @@
+                        
+ ** Lesson1**
+## Task1.py
+     
+![](https://sun9-65.userapi.com/c853628/v853628027/11c0ad/4RCDE6KqdPc.jpg)
+
+line(10, 20, 25, 23)
+![](https://sun9-53.userapi.com/c853628/v853628027/11c0b7/0x0rA1rZr7o.jpg)
+
+background(215, 134, 88)
+![](https://sun9-63.userapi.com/c853628/v853628027/11c0d9/30uJqHO9K5I.jpg)
+
+rect(1, 1, 10, 5) # прямоугольник  
+ellipse(10, 5, 5, 10) # эллипс 
+triangle(20, 20, 30, 20, 25, 40) # треугольник
+arc(479, 300, 280, 280, PI, TWO_PI) # арка
+![](https://sun9-7.userapi.com/c853628/v853628027/11c109/K_zUTGVPfbk.jpg)
+
+stroke(55, 100, 30)
+fill(200, 155, 40)
+rect(1, 1, 10, 5) # прямоугольник
+ellipse(10, 5, 5, 10) # эллипс 
+triangle(20, 20, 30, 20, 25, 40) # треугольник
+arc(479, 300, 280, 280, PI, TWO_PI) # арка
+![](https://sun9-37.userapi.com/c853628/v853628027/11c13b/IcwPz_CO8sE.jpg)
+
+print('hello, Python')
+![](https://sun9-40.userapi.com/c853628/v853628100/11fd07/jk9E1Lcfg7w.jpg)
+
+
+stroke(243,76,14)
+line(20, 50, 80, 10)
+
+stroke(111, 11, 1)
+line(10, 80, 50, 20)
+
+stroke(1, 11, 111)
+line(5, 10, 30, 55)
+![](https://sun9-28.userapi.com/c853628/v853628100/11fd21/jFNfsw8YqU4.jpg)
+
+
+##                                  Task2.py
+def setup():
+    size(300, 300)
+    
+def draw():
+    line(pmouseX, pmouseY, mouseX, mouseY)
+![](https://sun9-16.userapi.com/c853628/v853628100/11fd69/xuyR3UB6j3U.jpg)
+
