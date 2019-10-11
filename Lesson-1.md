@@ -48,7 +48,8 @@ def draw():
 ![](https://sun9-16.userapi.com/c853628/v853628100/11fd69/xuyR3UB6j3U.jpg)
 
  ###      Task 3
-`def setup(): ``size(400, 400) `
+`def setup(): `
+`size(400, 400) `
 `f = createFont("Arial", True) `
 `textFont(f, 50) `
 
