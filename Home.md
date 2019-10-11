@@ -47,3 +47,13 @@ def draw():
     line(pmouseX, pmouseY, mouseX, mouseY)
 ![](https://sun9-16.userapi.com/c853628/v853628100/11fd69/xuyR3UB6j3U.jpg)
 
+ ###      Task 3
+`def setup(): ``size(400, 400) `
+`f = createFont("Arial", True) `
+`textFont(f, 50) `
+
+`def draw(): `
+`fill(255, 3, 0) `
+`text("M", 180, 200) `
+`line(pmouseX, pmouseY, mouseX, mouseY)`
+![](https://sun9-7.userapi.com/c855120/v855120541/124775/0VvwoYLMYOo.jpg)
