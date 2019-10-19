@@ -153,3 +153,5 @@ def draw():
             if x > 151 and y == 50:
                 x = 0
                 y = 100
+
+![](https://sun9-50.userapi.com/c857228/v857228499/11b32/X3DpzGpEX7U.jpg)
