@@ -86,4 +86,4 @@ def draw():
             x = x + pixel_size
         x = 0
         y = y + pixel_size
-![](https://vk.com/im?sel=121637054&z=photo121637054_457243503%2F9de3ceb56fd775af47)
+![](https://vk.com/im?sel=121637054&z=photo121637054_457243504%2Fd28ebb58158f0c959b)
