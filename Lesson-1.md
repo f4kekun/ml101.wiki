@@ -1,4 +1,4 @@
-                        
+                
  ** Lesson1**
 ## Task1.py
      
@@ -47,7 +47,7 @@ def draw():
     line(pmouseX, pmouseY, mouseX, mouseY)
 ![](https://sun9-16.userapi.com/c853628/v853628100/11fd69/xuyR3UB6j3U.jpg)
 
- ###      Task 3
+ ###                                Task 3
 `def setup(): `
 `size(400, 400) `
 `f = createFont("Arial", True) `
@@ -59,66 +59,7 @@ def draw():
 `line(pmouseX, pmouseY, mouseX, mouseY)`
 ![](https://sun9-7.userapi.com/c855120/v855120541/124775/0VvwoYLMYOo.jpg)
 
-
-
-
-
-size(200, 200)
-pixels2D = [ [255, 255, 40, 30],  
-          [0, 100, 200, 255],
-          [50, 50, 50, 50],
-          [200, 200, 200, 200]]
-        
-fill(pixels2D[0][0])
-rect(0, 0, 50, 50)
-
-fill(pixels2D[0][1])
-rect(50, 0, 50, 50)
-
-fill(pixels2D[0][2])
-rect(100, 0, 50, 50)
-
-fill(pixels2D[0][3])
-rect(150, 0, 50, 50)
-
-
-fill(pixels2D[1][0])
-rect(0, 50, 50, 50)
-
-fill(pixels2D[1][1])
-rect(50, 50, 50, 50)
-
-fill(pixels2D[1][2])
-rect(100, 50, 50, 50)
-
-fill(pixels2D[1][3])
-rect(150, 50, 50, 50)
-
-
-fill(pixels2D[2][0])
-rect(0, 100, 50, 50)
-
-fill(pixels2D[2][1])
-rect(50, 100, 50, 50)
-
-fill(pixels2D[2][2])
-rect(100, 100, 50, 50)
-
-fill(pixels2D[2][3])
-rect(150, 100, 50, 50)
-
-
-fill(pixels2D[3][0])
-rect(0, 150, 50, 50)
-
-fill(pixels2D[3][1])
-rect(50, 150, 50, 50)
-
-fill(pixels2D[3][2])
-rect(100, 150, 50, 50)
-
-fill(pixels2D[3][3])
-rect(150, 150, 50, 50)
+ ###                                Task 4
 
 pixels2D = [ [0, 250, 235, 201], 
              [100, 150, 30, 250],
@@ -127,16 +68,12 @@ pixels2D = [ [0, 250, 235, 201],
 
 pixel_size = 50
 canvas_size = len(pixels2D) * pixel_size
-
-
 x = 0
 y = 0
-
 def setup():
     size(canvas_size, canvas_size)
     background(2, 25, 255)
     noLoop()
-
 
 def draw():
     for row in pixels2D:
