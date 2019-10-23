@@ -120,7 +120,7 @@ rect(100, 150, 50, 50)
 fill(pixels2D[3][3])
 rect(150, 150, 50, 50)
 
-
+![](https://sun9-35.userapi.com/c853620/v853620025/13af4f/YbhrV3f07QU.jpg)
 
 
 pixels2D = [ [0, 250, 235, 201], 
