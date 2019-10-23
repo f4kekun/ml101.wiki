@@ -120,10 +120,6 @@ rect(100, 150, 50, 50)
 fill(pixels2D[3][3])
 rect(150, 150, 50, 50)
 
-
-![](https://sun9-35.userapi.com/c853620/v853620025/13af4f/YbhrV3f07QU.jpg)
-
-
 pixels2D = [ [0, 250, 235, 201], 
              [100, 150, 30, 250],
              [0, 250, 235, 201],
@@ -139,21 +135,18 @@ y = 0
 def setup():
     size(canvas_size, canvas_size)
     background(2, 25, 255)
+    noLoop()
+
 
 def draw():
     for row in pixels2D:
+        for col in pixels2D:
             global x
             global y
             random_color = random(0, 255)
             fill(random_color)
             rect(x, y, pixel_size, pixel_size)
             x = x + pixel_size
-            if x > 150:
-                x = 0
-                y = 50
-            if x > 151 and y == 50:
-                x = 0
-                y = 100
-
-![](https://sun9-50.userapi.com/c857228/v857228499/11b32/X3DpzGpEX7U.jpg)
-
+        x = 0
+        y = y + pixel_size
+![](https://vk.com/im?sel=121637054&z=photo121637054_457243503%2F9de3ceb56fd775af47)
