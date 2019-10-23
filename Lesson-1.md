@@ -60,7 +60,7 @@ def draw():
 ![](https://sun9-7.userapi.com/c855120/v855120541/124775/0VvwoYLMYOo.jpg)
 
  ###                                Task 4
-
+![](https://vk.com/im?sel=121637054&z=photo121637054_457243504%2Fd28ebb58158f0c959b)
 pixels2D = [ [0, 250, 235, 201], 
              [100, 150, 30, 250],
              [0, 250, 235, 201],
@@ -86,4 +86,3 @@ def draw():
             x = x + pixel_size
         x = 0
         y = y + pixel_size
-![](https://vk.com/im?sel=121637054&z=photo121637054_457243504%2Fd28ebb58158f0c959b)
