@@ -87,7 +87,7 @@ def draw():
         y = y + pixel_size
 ![](https://sun9-32.userapi.com/c856128/v856128320/136a2e/6x38oKQ4t6A.jpg)
 
-
+ ###                                Task 5
 pixels2D = [ [0, 250, 235, 201], 
              [100, 150, 30, 250],
              [0, 250, 235, 201],
