@@ -121,4 +121,4 @@ def draw():
         y = y + pixel_size
         i = i + 1
         j = 0
-![](https://sun9-53.userapi.com/c855420/v855420933/12edae/v6iCxjXArGs.jpg)
+![](https://sun9-22.userapi.com/c855420/v855420933/12edc1/D-dhLFzQrLE.jpg)
