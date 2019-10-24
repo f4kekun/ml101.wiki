@@ -122,3 +122,39 @@ def draw():
         i = i + 1
         j = 0
 ![](https://sun9-22.userapi.com/c855420/v855420933/12edc1/D-dhLFzQrLE.jpg)
+
+
+pixels2D = [ [0, 250, 235, 201], 
+             [100, 150, 30, 250],
+             [0, 250, 235, 201],
+             [100, 150, 30, 250] ]
+
+pixel_size = 50
+canvas_size = len(pixels2D) * pixel_size
+x = 0
+y = 0
+a = 0
+b = 0
+def setup():
+    size(canvas_size, canvas_size)
+    background(2, 25, 255)
+    #noLoop()
+def draw():
+    i = 0
+    j = 0
+    a = mouseX
+    b = mouseY
+    for row in pixels2D:
+        for col in pixels2D:
+            global x
+            global y
+            random_color = random(0, 255)                            
+            fill(random_color)
+            if a < 51 and b < 51:
+                fill(random_color)
+            rect(x, y, pixel_size, pixel_size)
+            x = x + pixel_size
+            print(a, b)
+        x = 0
+        y = y + pixel_size
+     
