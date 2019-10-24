@@ -86,3 +86,39 @@ def draw():
         x = 0
         y = y + pixel_size
 ![](https://sun9-32.userapi.com/c856128/v856128320/136a2e/6x38oKQ4t6A.jpg)
+
+
+pixels2D = [ [0, 250, 235, 201], 
+             [100, 150, 30, 250],
+             [0, 250, 235, 201],
+             [100, 150, 30, 250] ]
+
+pixel_size = 50
+canvas_size = len(pixels2D) * pixel_size
+x = 0
+y = 0
+def setup():
+    size(canvas_size, canvas_size)
+    background(2, 25, 255)
+    noLoop()
+
+def draw():
+    i = 0
+    j = 0
+    for row in pixels2D:
+        for col in pixels2D:
+            global x
+            global y
+            random_color = random(0, 255)
+            if i == j:                                          
+                fill(255, 0, 0)
+            else:
+                fill(random_color)
+            rect(x, y, pixel_size, pixel_size)
+            x = x + pixel_size
+            j = j + 1
+        x = 0
+        y = y + pixel_size
+        i = i + 1
+        j = 0
+![](https://sun9-53.userapi.com/c855420/v855420933/12edae/v6iCxjXArGs.jpg)
