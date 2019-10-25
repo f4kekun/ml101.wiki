@@ -123,7 +123,7 @@ def draw():
         j = 0
 ![](https://sun9-22.userapi.com/c855420/v855420933/12edc1/D-dhLFzQrLE.jpg)
 
-
+ ###                                Task 6
 pixels2D = [ [0, 250, 235, 201], 
              [100, 150, 30, 250],
              [0, 250, 235, 201],
@@ -138,23 +138,65 @@ b = 0
 def setup():
     size(canvas_size, canvas_size)
     background(2, 25, 255)
-    #noLoop()
-def draw():
-    i = 0
-    j = 0
-    a = mouseX
-    b = mouseY
+    frameRate(1) 
     for row in pixels2D:
         for col in pixels2D:
             global x
             global y
             random_color = random(0, 255)                            
             fill(random_color)
-            if a < 51 and b < 51:
-                fill(random_color)
             rect(x, y, pixel_size, pixel_size)
             x = x + pixel_size
             print(a, b)
         x = 0
         y = y + pixel_size
-     
+def draw():
+    a = mouseX
+    b = mouseY
+    print(a, b) 
+    if a < 51 and b < 51: 
+        r = random(0, 255) 
+        t = random(0, 255) 
+        p = random(0, 255) 
+        f = random(0, 255) 
+        g = random(0, 255) 
+        h = random(0, 255) 
+        k = random(0, 255) 
+        l = random(0, 255) 
+        n = random(0, 255) 
+        v = random(0, 255) 
+        fill(r) 
+        rect(0, 0, pixel_size, pixel_size)
+        fill(t) 
+        rect(0, 50, pixel_size, pixel_size)
+        fill(p) 
+        rect(0, 100, pixel_size, pixel_size)  
+        fill(f) 
+        rect(0, 150, pixel_size, pixel_size)   
+       
+        fill(g) 
+        rect(50, 0, pixel_size, pixel_size)    
+        fill(h) 
+        rect(50, 50, pixel_size, pixel_size)    
+        fill(k)      
+        rect(50, 100, pixel_size, pixel_size)
+        fill(l) 
+        rect(50, 150, pixel_size, pixel_size)
+       
+        fill(n) 
+        rect(100, 0, pixel_size, pixel_size)  
+        fill(v) 
+        rect(100, 50, pixel_size, pixel_size)   
+        fill(r) 
+        rect(100, 100, pixel_size, pixel_size)    
+        fill(t) 
+        rect(100, 150, pixel_size, pixel_size)       
+        
+        fill(p) 
+        rect(150, 0, pixel_size, pixel_size)  
+        fill(h) 
+        rect(150, 50, pixel_size, pixel_size)   
+        fill(g) 
+        rect(150, 100, pixel_size, pixel_size)    
+        fill(v) 
+        rect(150, 150, pixel_size, pixel_size) 
