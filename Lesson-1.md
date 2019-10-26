@@ -200,3 +200,22 @@ def draw():
         rect(150, 100, pixel_size, pixel_size)    
         fill(v) 
         rect(150, 150, pixel_size, pixel_size) 
+
+ ###                                Task 7
+
+1. нарисовать  изображение
+2. изменение фона с белого на черный и обратно
+
+def setup():
+    size(500, 500)
+    background(0, 255, 0, 255)
+def draw():
+    a = 0
+    b = 0
+    a = mouseX
+    b = mouseY
+    if b < 250 and mousePressed:
+        background(0, 0, 0, 0)
+    if b > 250 and mousePressed:
+        background(255, 255, 255, 255)
+    print(b)
