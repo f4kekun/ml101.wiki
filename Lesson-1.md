@@ -203,9 +203,6 @@ def draw():
 
  ###                                Task 7
 
-1. нарисовать  изображение
-2. изменение фона с белого на черный и обратно
-
 def setup():
     size(500, 500)
     background(0, 255, 0, 255)
@@ -264,7 +261,7 @@ def draw():
     
     fill(0, 0, 0) # черный треугольник
     noStroke()
-    triangle(260, 340, 20, 260, 320, 380) 
+    triangle(240, 320, 20, 220, 300, 380) 
     fill(255, 246, 77) # желтый круг
     stroke(0, 0, 0)
     circle(90, 310, 32)
@@ -278,18 +275,73 @@ def draw():
     fill(255, 130, 77) # red crc
     stroke(0, 0, 0)
     circle(200, 295, 20)
-    noFill()           # stroke
+    noFill()                 # stroke
     stroke(0, 0, 0)
     circle(200, 295, 50)
-    fill(255, 179, 179, 95) # float crc
+    fill(255, 179, 179, 95)  # float crc
     stroke(0, 0, 0)
     circle(235, 315, 50)
-    fill(124, 164, 252, 90) # blue crc
+    fill(124, 164, 252, 90)  # blue crc
     stroke(0, 0, 0)
     circle(239, 275, 50)
     
+    noStroke()               # square
+    fill(255, 130, 77, 50)
+    square(135, 150, 70)
+    
+    noFill()                 # central crc
+    stroke(0, 0, 0)
+    circle(225, 180, 70)
+    
+    fill(0, 0, 0)            #frst quad
+    quad(20, 180, 60, 180, 60, 190, 20, 190)
+    
+    quad(40, 250, 60, 250, 60, 255, 40, 255) # sec quad
+    
+    fill(124, 164, 252, 90)
+    noStroke()
+    quad(30, 295, 65, 285, 110, 350, 90, 380)
+    
+    fill(0, 43, 143)         #blue square  
+    square(120, 360, 30)
+    
+    stroke(255, 0, 0, 90)    #line
+    strokeWeight(5)
+    line(290, 70, 165, 370)
+    
+    fill(0, 43, 143)  
+    noStroke()       
+    square(195, 380, 10)
+    
+    fill(0, 43, 143)  
+    noStroke()       #blue square  
+    square(240, 365, 5)
     
     
+    circle(167, 320, 4)
+    circle(198, 337, 5)
+    circle(269, 337, 5)
+    circle(268, 299, 6)
+    circle(344, 312, 5)
+    circle(317, 267, 5)
+    circle(318, 239, 5)
+    circle(146, 253, 2)
+    circle(202, 232, 2)
+    circle(272, 170, 2)
+    circle(270, 206, 2)
+    
+    noFill()
+    stroke(0, 0, 0, 90)
+    strokeWeight(1)
+    bezier(140, 130,160, 180, 100, 200, 160, 240)
+    bezier(138, 65, 200, 115, 130, 201, 174, 230)
+    strokeWeight(1)
+    line(250, 130, 313, 108)
+    line(254, 137, 302, 97)
+    line( 265, 146, 290, 90)
+    line(282, 89, 303, 124)
+    line(277, 93, 297, 127)
+    line(278, 101, 284, 133)
     a = 0
     b = 0
     a = mouseX
@@ -299,6 +351,6 @@ def draw():
     if b > 200 and mousePressed:
         background(255, 255, 255)
     print(a, b)
-
+![](https://sun9-26.userapi.com/c853524/v853524020/1419ad/ydamYL3O-Ms.jpg)
 
 ![](http://www.wassilykandinsky.ru/images/works/544.jpg)
