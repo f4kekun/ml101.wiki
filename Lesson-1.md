@@ -219,3 +219,84 @@ def draw():
     if b > 250 and mousePressed:
         background(255, 255, 255, 255)
     print(b)
+
+
+
+
+def setup():
+    size(400, 400)
+    background(255, 226, 201)
+def draw():
+    fill(194, 155, 110, 50)
+    noStroke()
+    triangle(220, 80, 30, 360, 320, 220) #большой треугольник
+    
+    fill(240, 93, 93, 50)
+    noStroke()
+    triangle(200, 40, 240, 20, 220, 140) # второй треугольник
+    
+    stroke(0, 0, 0) #контур круг
+    strokeWeight(1)
+    noFill()
+    circle(80, 100, 100)
+    stroke(0, 0, 0) # второй контур
+    noFill()
+    circle(80, 100, 90)
+    stroke(189, 125, 74) # третий
+    strokeWeight(5)
+    noFill()
+    circle(80, 100, 80)
+    stroke(0, 0, 0) # 4
+    strokeWeight(1)
+    noFill()
+    circle(80, 100, 75)
+    stroke(92, 148, 250) # 5
+    strokeWeight(5)
+    noFill()
+    circle(80, 100, 30)
+    fill(189, 125, 75) # 6
+    noStroke()
+    circle(80, 100, 25)
+    stroke(0, 0, 0) # 7
+    strokeWeight(1)
+    noFill()
+    circle(80, 100, 30)
+    
+    fill(0, 0, 0) # черный треугольник
+    noStroke()
+    triangle(260, 340, 20, 260, 320, 380) 
+    fill(255, 246, 77) # желтый круг
+    stroke(0, 0, 0)
+    circle(90, 310, 32)
+    
+    fill(255, 255, 255) # white crc
+    stroke(0, 0, 0)
+    circle(200, 295, 60)
+    fill(255, 246, 77) # yellow crc
+    stroke(0, 0, 0)
+    circle(200, 295, 45)
+    fill(255, 130, 77) # red crc
+    stroke(0, 0, 0)
+    circle(200, 295, 20)
+    noFill()           # stroke
+    stroke(0, 0, 0)
+    circle(200, 295, 50)
+![](http://www.wassilykandinsky.ru/images/works/544.jpg)
+    fill(255, 179, 179, 95) # float crc
+    stroke(0, 0, 0)
+    circle(235, 315, 50)
+    fill(124, 164, 252, 90) # blue crc
+    stroke(0, 0, 0)
+    circle(239, 275, 50)
+    
+    
+    
+    a = 0
+    b = 0
+    a = mouseX
+    b = mouseY
+    if b < 200 and mousePressed:
+        background(0, 0, 0)
+    if b > 200 and mousePressed:
+        background(255, 255, 255)
+    print(a, b)
