@@ -281,7 +281,6 @@ def draw():
     noFill()           # stroke
     stroke(0, 0, 0)
     circle(200, 295, 50)
-![](http://www.wassilykandinsky.ru/images/works/544.jpg)
     fill(255, 179, 179, 95) # float crc
     stroke(0, 0, 0)
     circle(235, 315, 50)
@@ -300,3 +299,6 @@ def draw():
     if b > 200 and mousePressed:
         background(255, 255, 255)
     print(a, b)
+
+
+![](http://www.wassilykandinsky.ru/images/works/544.jpg)
