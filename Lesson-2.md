@@ -36,6 +36,7 @@ def setup():
 def draw():
     background(255, 255, 255)
     global angle 
+
     y1 = offset + sin(angle) * step
     y2 = offset + sin(angle + 0.4) * step
     y3 = offset + sin(angle + 0.5) * step
