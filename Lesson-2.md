@@ -22,10 +22,59 @@ def draw():
 
 ![](https://sun9-53.userapi.com/c858336/v858336041/c6fca/5U98f3oC8rc.jpg)
 
+## **Task 2**
+angle = 0
+offset = 150
+step = 100
+step2 = 50
+speed = 0.07
+num = 20
+def setup():
+    size(800, 300)
+    fill(0)
+    noStroke()
+def draw():
+    background(255, 255, 255)
+    global angle 
+    y1 = offset + sin(angle) * step
+    y2 = offset + sin(angle + 0.4) * step
+    y3 = offset + sin(angle + 0.5) * step
+    y4 = offset + sin(angle + 0.7) * step
+    y5 = offset + sin(angle + 0.9) * step
+    y6 = offset + sin(angle + 1.1) * step
+    y7 = offset + sin(angle + 1.4) * step
+    y8 = offset + sin(angle + 1.5) * step
+    fill(0, 0, 0)
+    ellipse(50, y1, 20, 20)
+    ellipse(150, y2, 20, 20)
+    ellipse(250, y3, 20, 20)
+    ellipse(350, y4, 20, 20)
+    ellipse(450, y5, 20, 20)
+    ellipse(550, y6, 20, 20)
+    ellipse(650, y7, 20, 20)
+    ellipse(750, y8, 20, 20)
+    angle = angle + speed
+    
+    y1 = offset + cos(angle) * step2
+    y2 = offset + cos(angle + 0.4) * step2
+    y3 = offset + cos(angle + 0.5) * step2
+    y4 = offset + cos(angle + 0.7) * step2
+    y5 = offset + cos(angle + 0.9) * step2
+    y6 = offset + cos(angle + 1.1) * step2
+    y7 = offset + cos(angle + 1.4) * step2
+    y8 = offset + cos(angle + 1.5) * step2
+    fill(34, 56, 232)
+    ellipse(50, y1, 20, 20)
+    ellipse(150, y2, 20, 20)
+    ellipse(250, y3, 20, 20)
+    ellipse(350, y4, 20, 20)
+    ellipse(450, y5, 20, 20)
+    ellipse(550, y6, 20, 20)
+    ellipse(650, y7, 20, 20)
+    ellipse(750, y8, 20, 20)
+    angle = angle + speed
 
-
-
-
+![](https://sun9-51.userapi.com/c854528/v854528695/146630/8-Ombox2pVc.jpg)
 
 
 
