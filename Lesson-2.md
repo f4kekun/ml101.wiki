@@ -79,3 +79,48 @@ def draw():
 
 
 
+angle = 0.0
+speed = 0.005
+x = 0
+y = 0
+def setup():
+   size(1000, 1000)
+   fill(0)
+   noStroke()
+   
+def draw():   
+    background(255, 255, 255)
+    global angle
+    
+   
+    for i in range (12):
+        push()
+        translate(width/2, height/2)
+        rotate(i)
+        rect(50, 50, 52, 52)
+        translate(0, mouseX)
+        rotate(angle)
+        for j in range(20):
+            push()
+            translate(10, 10)
+            stroke(35, 54, 32)
+            strokeWeight(5)
+            rotate(j)
+            translate(0, mouseY/3)
+            line(30, 20, 85, 75)
+            rotate(angle)
+            for k in range(2):
+                push()
+                translate(20, 20)
+                fill(255, 0, 0)
+                noStroke
+                rotate(k)
+                translate(mouseX/2, mouseY/2)
+                quad(20, 180, 60, 180, 60, 190, 20, 190)
+                rotate(angle)
+                pop()
+            pop()
+        pop()
+        
+angle = angle + speed
+![](https://sun9-29.userapi.com/c857520/v857520872/f7b97/6Ee3Hl7rp8c.jpg)
